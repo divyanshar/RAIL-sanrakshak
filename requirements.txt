@@ -37,7 +37,7 @@ facexlib==0.3.0
 fastapi==0.114.1
 fastjsonschema==2.20.0
 ffmpeg-python==0.2.0
-filelock==3.16.0
+filelock==4.3.0
 filterpy==1.4.5
 Flask==3.0.3
 flatbuffers==24.3.25
