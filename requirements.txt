@@ -115,7 +115,7 @@ packaging==20.9
 pandas==2.2.2
 pandocfilters==1.5.1
 parso==0.8.4
-pillow==10.4.0
+pillow==13.0.0
 platformdirs==4.3.3
 prometheus_client==0.20.0
 prompt_toolkit==3.0.47
