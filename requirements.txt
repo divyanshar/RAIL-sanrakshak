@@ -186,7 +186,7 @@ tzdata==2024.1
 ultralytics==8.2.101
 ultralytics-thop==2.0.8
 uri-template==1.3.0
-urllib3==2.2.2
+urllib3==2.8.0
 uvicorn==0.30.6
 watchdog==4.0.2
 wcwidth==0.2.13
