@@ -128,7 +128,7 @@ pycparser==2.22
 pydantic==2.9.1
 pydantic_core==2.23.3
 pydeck==0.9.1
-Pygments==2.18.0
+Pygments==2.20.0
 pyparsing==3.1.4
 pytesseract==0.3.13
 python-dateutil==2.9.0.post0
