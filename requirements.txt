@@ -43,7 +43,7 @@ Flask==3.0.3
 flatbuffers==24.3.25
 fonttools==4.53.1
 fqdn==1.5.1
-fsspec==2024.9.0
+fsspec==2026.6.0
 future==1.0.0
 fuzzywuzzy==0.18.0
 gast==0.6.0
